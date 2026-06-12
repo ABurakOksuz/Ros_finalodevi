@@ -1,0 +1,21 @@
+locations:
+  - INFORMATION_DESK
+  - SCIENCE_SECTION
+  - NOVEL_SECTION
+  - CHECKOUT_AREA
+
+INFORMATION_DESK:
+  goal: {x: 1.575, y: 2.349, yaw: 0.0}
+  qr_expected: "LOCATION=INFORMATION_DESK"
+
+SCIENCE_SECTION:
+  goal: {x: -3.570, y: 6.305, yaw: 0.0}
+  qr_expected: "LOCATION=SCIENCE_SECTION"
+
+NOVEL_SECTION:
+  goal: {x: 0.004, y: -4.212, yaw: 0.0}
+  qr_expected: "LOCATION=NOVEL_SECTION"
+
+CHECKOUT_AREA:
+  goal: {x: 6.279, y: 1.269, yaw: 0.0}
+  qr_expected: "LOCATION=CHECKOUT_AREA"

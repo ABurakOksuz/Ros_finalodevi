@@ -1,0 +1,29 @@
+<?xml version="1.0" ?>
+<sdf version="1.6">
+  <model name="qr_info">
+    <static>true</static>
+    <link name="link">
+      <pose>0 0 0.15 0 0 0</pose>
+      <visual name="visual">
+        <geometry>
+          <box>
+            <size>0.4 0.4 0.01</size>
+          </box>
+        </geometry>
+        <material>
+          <script>
+            <uri>model://qr_info/materials/scripts</uri>
+            <uri>model://qr_info/materials/textures</uri>
+            <name>QR_Info</name> </script>
+        </material>
+      </visual>
+      <collision name="collision">
+        <geometry>
+          <box>
+            <size>0.4 0.4 0.01</size>
+          </box>
+        </geometry>
+      </collision>
+    </link>
+  </model>
+</sdf>
